@@ -1,0 +1,7 @@
+
+Name: Funsho Akingbade
+Matric Number:23CH034171
+Machine Learning Algorithm Used: Logistic Regression
+Model persistence method used: Joblib
+Live URL of the hosted application: https://your-app-url-here
+GitHub repository link: https://github.com/yourusername/Titanic_Project_Funsho_123456
